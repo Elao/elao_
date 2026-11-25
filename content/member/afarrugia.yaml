@@ -1,11 +1,16 @@
-active: false
+active: true
 🚲: true
 
 name: Arthur Farrugia
 pseudo: Arti
 position: "Développeur"
-bio: "Tu vois, je suis mon meilleur modèle car on vit dans une réalité qu'on a créée et que j'appelle illusion et c'est une sensation réelle qui se produit si on veut ! C'est cette année que j'ai eu la révélation !"
-integrationDate: 06-04-2020
+bio: |
+    Fort d’une dizaine d’années d’expérience avec Symfony, Arthur construit des applications fiables, lisibles et faciles à faire évoluer. Avant de rejoindre Elao, il a été Lead Developer, une expérience qui lui a appris qu’un projet réussi tient autant à la qualité du code qu’à la confiance construite avec les personnes qui l’utilisent.
+
+    Pour lui, un code soigné est avant tout un service rendu aux clients: moins de mauvaises surprises, des évolutions plus simples à mettre en place et plus de sérénité au quotidien. Il aime prendre le temps de bien comprendre un besoin, choisir des solutions solides plutôt que spectaculaires et expliquer ses choix avec des mots simples. Le tout dans la bonne humeur, évidemment.
+
+    Une rigueur qu’il cultive aussi à l’entraînement de MMA/JJB, avant de se détendre en cuisine, autour d’une table de jeu de rôle ou manette en main.
+integrationDate: 12-11-2026
 
 website: ~
 twitter: ~
@@ -20,3 +25,4 @@ emojis:
     - 🎲
     - 🎮
     - 🥊
+    - 👨‍🍳

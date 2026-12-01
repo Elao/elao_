@@ -43,7 +43,7 @@
         "@swup/forms-plugin": "^2.0",
         "@swup/slide-theme": "^1.0",
         "@symfony/ux-swup": "file:vendor/symfony/ux-swup/assets",
-        "@symfony/webpack-encore": "^4.1.1",
+        "@symfony/webpack-encore": "^7.2.1",
         "autoprefixer": "^10.0.0",
         "concurrently": "^6.2.0",
         "core-js": "^3.23.0",

@@ -1,5 +1,5 @@
 ---
-title: "PanneauPocket - Sites auto-générés"
+title: "PanneauPocket - Sites auto‑générés"
 lastModified: "2026-12-02"
 date: "2026-12-02"
 
@@ -12,7 +12,7 @@ size: 6 mois
 services: ["Accompagnement", "Développement", "Accessibilité"]
 terms: ["symfony", "react", "astro", "strapi", "docker", "kubernetes"]
 members: ["njacquot", "pmoreau", "bleveque", "equentin", "eflahaut"]
-images: ["content/images/casestudies/panneaupocket-sites/site-genere.jpg"]
+images: ["content/images/casestudies/panneaupocket-sites/site-genere-macbook.jpg"]
 ---
 
 ## Le contexte du projet

@@ -1,6 +1,6 @@
 ---
 title: 'Arthur, développeur chez Elao'
-date: '2026-12-08' # Au format YYYY-MM-DD
+date: '2026-12-07' # Au format YYYY-MM-DD
 lastModified: ~ # À utiliser pour indiquer explicitement qu'un article à été mis à jour
 description: ''
 authors: [elao, afarrugia] # multiple acceptés

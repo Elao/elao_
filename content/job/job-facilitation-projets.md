@@ -77,4 +77,4 @@ Le télétravail se fait à volonté, même si nous aimons nous retrouver.
 
 ## Le poste vous intéresse ?
 
-Si vous vous reconnaissez dans le profil recherché et que vous avez envie d'en savoir un peu plus, n'hésitez pas à nous pousser un petit email sur [jobs@elao.com](mailto:jobs@elao.com) ou de passer par la [page contact](https://www.elao.com/contact/), nous serons heureux·ses de faire votre connaissance !
+Si vous vous reconnaissez dans le profil recherché et que vous avez envie d'en savoir un peu plus, n'hésitez pas à nous pousser un petit email sur [jobs@elao.com](mailto:jobs@elao.com), nous serons heureux·ses de faire votre connaissance !

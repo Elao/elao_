@@ -1,5 +1,46 @@
 .page-contact {}
 
+.contact-application {
+  margin-top: 60px;
+  width: 100%;
+
+  .brick-send-message {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 60px;
+
+    .title {
+      margin: 0;
+      font-size: 36px;
+    }
+  }
+
+  .contact-application__note {
+    flex-basis: 100%;
+    margin: 0 20px;
+    font-family: 'faktum regular';
+    font-size: 18px;
+    text-align: center;
+
+    a {
+      text-decoration: underline;
+    }
+  }
+}
+
+@media (max-width: $screen-sm) {
+  .contact-application .brick-send-message {
+    flex-direction: column;
+    align-items: flex-start;
+
+    .title {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+  }
+}
+
 @media (max-width: $screen-lg) {
   .page-contact {
     display: flex;

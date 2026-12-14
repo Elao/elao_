@@ -49,6 +49,20 @@
                     </div>
                 </div>
             </div>
+
+            <div class="bricks contact-application">
+                <a href="mailto:{{ site.contact.jobs_email }}?subject={{ 'Candidature spontanée'|url_encode }}" class="brick-send-message">
+                    <h3 class="title">Tu veux nous rejoindre ?</h3>
+                    <span class="animation">
+                        {% include 'partials/svg-letter.html.twig' %}
+                        <span>Envoyer une candidature</span>
+                    </span>
+                </a>
+                <p class="contact-application__note">
+                    Tu peux aussi nous écrire directement à <a href="mailto:{{ site.contact.jobs_email }}">{{ site.contact.jobs_email }}</a>.
+                    Nos offres sont sur la page <a href="{{ path('carriere') }}">Travailler chez Elao</a>.
+                </p>
+            </div>
         </div>
     </div>
 {% endblock %}

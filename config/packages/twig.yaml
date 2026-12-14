@@ -14,6 +14,7 @@ twig:
             birthdate: 01/01/2005
             contact:
                 email: contact@elao.com
+                jobs_email: jobs@elao.com
                 phone: 04 82 53 37 19
                 publicationDirector: Xavier GORSE
                 address:

@@ -1,7 +1,7 @@
 ---
 title: "PanneauPocket - Sites auto‑générés"
-lastModified: "2026-12-02"
-date: "2026-12-02"
+lastModified: "2026-12-14"
+date: "2026-12-14"
 
 # Params
 metaDescription: "PanneauPocket - Conception d'un générateur de sites web accessibles pour les collectivités"

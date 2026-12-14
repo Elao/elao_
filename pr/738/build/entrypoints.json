@@ -1,0 +1,25 @@
+{
+  "entrypoints": {
+    "app": {
+      "js": [
+        "/elao_/pr/738/build/runtime.5f9cadcd.js",
+        "/elao_/pr/738/build/910.3a4e12b3.js",
+        "/elao_/pr/738/build/637.52390a93.js",
+        "/elao_/pr/738/build/app.ed5069e3.js"
+      ],
+      "css": [
+        "/elao_/pr/738/build/app.85a9bb7a.css"
+      ]
+    },
+    "see": {
+      "js": [
+        "/elao_/pr/738/build/runtime.5f9cadcd.js",
+        "/elao_/pr/738/build/910.3a4e12b3.js",
+        "/elao_/pr/738/build/see.63f0f4e1.js"
+      ],
+      "css": [
+        "/elao_/pr/738/build/see.d77e78f8.css"
+      ]
+    }
+  }
+}

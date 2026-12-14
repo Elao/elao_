@@ -8,6 +8,9 @@
   position: absolute;
   top: -45px;
   left: 0;
+  // Keeps long titles from sliding under the highlight block
+  // (highlight starts at min(50%, 100% - 680px); title has a 30px left margin)
+  max-width: calc(min(50%, 100% - 680px) - 60px);
 }
 
 .banner-case-study__content {
@@ -64,6 +67,7 @@
 
   .banner-case-study__title {
     position: static;
+    max-width: none;
   }
 
   .banner-case-study__content {

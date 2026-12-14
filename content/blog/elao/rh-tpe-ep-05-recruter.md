@@ -104,3 +104,7 @@ journées, et qui va, à sa façon, infléchir la culture du groupe. Ça mérite
 de lui donner envie de rester parmi nous et de s’épanouir sur son nouveau poste.**
 
 **À suivre.** 👋
+
+!!! note "Cet article fait partie d'une série de plusieurs épisodes"
+    **L'épisode suivant** est disponible :  
+    [« L’intégration, l’art d’accueillir (vraiment) (épisode 6) »](./rh-tpe-ep-06-integration.md).

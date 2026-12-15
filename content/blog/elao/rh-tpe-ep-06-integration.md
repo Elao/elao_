@@ -97,7 +97,7 @@ l'équipe pour être le plus nombreux possible autour d'un petit-déjeuner de bi
 souriants : c'est tout bête, mais c'est souvent le premier souvenir qu'on garde d'une entreprise.
 
 <figure>
-    <img src="content/images/blog/2026/elao/rh-tpe-oceane/episode-6-pack-bienvenue.jpg" alt="Poste de travail prêt pour Emmanuelle : écran, cadre avec son avatar, carnet, stylo, mug isotherme et t-shirt Elao">
+    <img width="560" src="content/images/blog/2026/elao/rh-tpe-oceane/episode-6-pack-bienvenue.jpg" alt="Poste de travail prêt pour Emmanuelle : écran, cadre avec son avatar, carnet, stylo, mug isotherme et t-shirt Elao">
     <figcaption>
         <span class="figure__legend">Un poste prêt, et son pack de bienvenue</span>
     </figcaption>

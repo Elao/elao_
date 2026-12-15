@@ -66,11 +66,25 @@ mutuelle, déclarations, création des comptes et outils. Et surtout, la prépar
 social, fonctionnement des cycles de travail, des congés, des entretiens… Tout ce qu'un·e nouvel·le arrivant·e a besoin
 de savoir pour se sentir en terrain clair.
 
+<figure>
+    <img width="420" src="content/images/blog/2026/elao/rh-tpe-oceane/episode-6-livret-accueil.jpg" alt="Couverture du livret d'accueil Elao 2026">
+    <figcaption>
+        <span class="figure__legend">Notre livret d'accueil, remis à chaque nouvel·le arrivant·e</span>
+    </figcaption>
+</figure>
+
 **Côté organisation.** L'élection du parrain ou de la marraine, la construction du planning de la première semaine, les
 différents entretiens d'accueil, et une foule de petites attentions qui font la différence, jusqu'à la création de
 l'avatar qui rejoindra l'équipe sur nos outils et sur le site. On demande aussi, en amont, ses préférences de matériel :
-clavier, souris, Mac ou Windows. Un détail ? Pas vraiment : c'est le premier signe qu'on l'attend, lui ou elle en
+clavier, souris… Un détail ? Pas vraiment : c'est le premier signe qu'on l'attend, lui ou elle en
 particulier.
+
+<figure>
+    <img width="420" src="content/images/blog/2026/elao/rh-tpe-oceane/episode-6-mur-avatars.jpg" alt="Mur de cadres présentant les avatars pixel art de l'équipe Elao, avec le prénom et l'année d'arrivée de chacun·e">
+    <figcaption>
+        <span class="figure__legend">Le mur des avatars : chaque arrivée y ajoute son cadre</span>
+    </figcaption>
+</figure>
 
 **Côté technique.** La préparation des accès, de la machine, des adresses, et de tout l'environnement de travail, pour
 que, dès le premier matin, la personne puisse réellement commencer. On prépare aussi le topo sécurité et la présentation
@@ -81,6 +95,13 @@ des projets en cours.
 Le grand jour arrive. Le poste est prêt, avec son pack de bienvenue. Et parce qu'une arrivée, ça se fête, on prévient
 l'équipe pour être le plus nombreux possible autour d'un petit-déjeuner de bienvenue. Des viennoiseries et des visages
 souriants : c'est tout bête, mais c'est souvent le premier souvenir qu'on garde d'une entreprise.
+
+<figure>
+    <img src="content/images/blog/2026/elao/rh-tpe-oceane/episode-6-pack-bienvenue.jpg" alt="Poste de travail prêt pour Emmanuelle : écran, cadre avec son avatar, carnet, stylo, mug isotherme et t-shirt Elao">
+    <figcaption>
+        <span class="figure__legend">Un poste prêt, et son pack de bienvenue</span>
+    </figcaption>
+</figure>
 
 Au-delà de l'accueil, on veut aussi que la personne ait, dès le premier jour, toutes les cartes en main. Via notre SIRH,
 elle accède d'emblée à l'ensemble des documents qui la concernent : les chartes (télétravail, forfait mobilité durable),
@@ -98,3 +119,35 @@ Mais l'intégration ne s'arrête pas à ce premier jour. La vraie réussite se m
 
 Ces rendez-vous ne sont pas de la paperasse. Ce sont des moments où l'on dit, concrètement : **ton ressenti compte, et
 on veut que ça se passe bien.**
+
+## Le meilleur juge : quelqu'un qui a connu les deux
+
+La meilleure preuve qu'un process fonctionne, c'est le regard de celui qui peut comparer.
+[Arthur](../../member/afarrugia.yaml) est bien placé pour ça : il avait rejoint Elao une première fois, avant de partir
+deux ans dans une autre entreprise, puis de revenir parmi nous. Il a donc vécu l'avant et l'après.
+
+Sa première arrivée s'était faite en plein Covid, dans des conditions forcément particulières :
+
+> Xavier m'a apporté mon PC et j'ai échangé avec [Maxime Colin](../../member/mcolin.yaml) sur le projet que j'allais
+> intégrer.
+> <cite>— Arthur</cite>
+
+Un accueil sympathique, mais réduit à l'essentiel. Son retour, avec le processus actuel, a eu une tout autre saveur :
+
+> C'est appréciable d'avoir un planning des premiers jours, ça permet de savoir comment ça va se passer. C'est une
+> incertitude en moins, et ça rend l'arrivée dynamique, sans surprise.
+> <cite>— Arthur</cite>
+
+**Une incertitude en moins : c'est peut-être la plus juste définition d'un bon onboarding.**
+
+## Ce que j'en retiens
+
+Cadrer l'onboarding n'a rien enlevé à sa chaleur, au contraire. Un process clair, ce n'est pas un accueil froid :
+c'est l'assurance que l'attention ne dépende plus de qui s'en occupe ni du temps qu'on a devant soi. La spontanéité, on
+la garde pour le petit-déjeuner et les sourires ; le reste, on le sécurise.
+
+Quand je repense à ma propre arrivée, je mesure à quel point ces premiers instants comptent. **C'est peut-être ça, au
+fond, le plus beau pouvoir de la fonction RH : faire en sorte que, dès le premier jour, quelqu'un se sente attendu,
+accompagné et à sa place.**
+
+**À suivre.** 👋

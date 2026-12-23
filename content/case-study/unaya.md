@@ -11,7 +11,7 @@ size: 6 mois
 services: ["Conception UI/UX/DA", "Accompagnement", "Développement"]
 terms: ["react", "supabase"]
 members: ["mzelboch", "eflahaut", "pmoreau", "msteinhausser", "xgorse", "equentin"]
-images: ["content/images/casestudies/unaya/provisoire.png"] # TODO : visuel principal (+ 2 visuels secondaires facultatifs)
+images: ["content/images/casestudies/unaya/principal.jpg"]
 ---
 
 ## Le contexte du projet
@@ -31,7 +31,7 @@ Cette étape était primordiale pour pouvoir construire par la suite la directio
 <!-- TODO image : récupérer des captures du doc (plateforme de marque) -->
 
 <figure>
-    <img src="../images/casestudies/unaya/atelier-plateforme-marque.jpg" alt="L'équipe Unaya avec Murielle et Emmanuelle lors d'un atelier sur la plateforme de marque">
+    <img src="../images/casestudies/unaya/atelier-equipe.jpg" alt="L'équipe Unaya avec Murielle et Emmanuelle lors d'un atelier sur la plateforme de marque">
 </figure>
 
 ### La direction artistique
@@ -79,8 +79,8 @@ On les retrouve en fond de visuels ou de sections, mais aussi dans l'application
 </figure>
 
 <figure>
-    <img src="../images/casestudies/unaya/degrades-fonds.png" alt="Neuf dégradés de couleurs avec du grain">
-    <img src="../images/casestudies/unaya/degrades-visuels.png" alt="Deux exemples de visuels Unaya avec un dégradé en fond">
+    <img src="../images/casestudies/unaya/degrades-fonds.jpg" alt="Neuf dégradés de couleurs avec du grain">
+    <img src="../images/casestudies/unaya/degrades-visuels.jpg" alt="Visuel Unaya sur fond dégradé bleu : « Le courage n’est pas l’absence de peur mais la capacité à affronter celle-ci. »">
     <figcaption>
       <span class="figure__legend">Quelques dégradé utilisables en fond de visuels</span>
     </figcaption>
@@ -105,8 +105,8 @@ Le second enjeu UX portait sur la conception de « Mon Unaya », un récapitulat
 L’idée de représenter l’univers de chaque utilisateur comme une galaxie nous a conduits à imaginer une constellation de bulles : chacune correspond à un domaine d’activité, et sa taille reflète le temps qui lui a été consacré. Chaque bulle est cliquable, pour explorer le détail des domaines.
 
 <figure>
-    <img src="../images/casestudies/unaya/exploration-saisie.png" alt="Maquettes de l'accueil, de la saisie d'une activité et de la restitution">
-    <img src="../images/casestudies/unaya/exploration-restitution.png" alt="Maquettes de la restitution de l'humeur et de l'énergie">
+    <img src="../images/casestudies/unaya/exploration-saisie.jpg" alt="Maquettes de l'accueil et de la saisie d'une activité">
+    <img src="../images/casestudies/unaya/exploration-restitution.jpg" alt="Maquettes de la restitution du temps, de l'humeur et de l'énergie">
     <figcaption>
       <span class="figure__legend">les premières explorations du parcours de saisie des activités et de la restitution des informations</span>
     </figcaption>
@@ -121,13 +121,13 @@ Dans les applications de suivi des humeurs, celles-ci sont généralement repré
 Déjà lors de la création de la plateforme de marques, nous avions convenu que la santé mentale ne devait pas être jugée ni qualifiées selon des critères de bien ou de mal. Ainsi, il nous fallait donc trouver un système pour exprimer des humeurs changeantes sans y apposer trop d’étiquettes. De plus, ces humeurs ne sont pas unidimensionnelles, et ont requis l’addition de deux variables : les ressentis et l’énergie dépensée pour chaque moment rentré. Si le **ressenti** de chaque expérience passe forcément par une caractérisation allant du très bon au très mauvais, les humeurs, elles, suivent la métaphore d’un ciel passant de la nuit à l’aube.
 
 <figure>
-    <img src="../images/casestudies/unaya/humeurs-saisie.png" alt="Trois écrans de saisie d'une activité, dont le dégradé change selon la qualité et l'énergie renseignées">
+    <img src="../images/casestudies/unaya/humeurs-saisie.jpg" alt="Trois écrans de saisie d'une activité, dont le dégradé change selon la qualité et l'énergie renseignées">
 </figure>
 
 Pour chacune des 9 combinaisons ressenti/énergie, nous avons ainsi créé un dégradé allant du bleu nuit au vert éclatant, et chaque nom d’humeur a été choisi en conséquence. De nuit noire à Aube éclatante, les utilisateurs ne voient donc jamais leur état d’esprit comme une scène grise et figée, mais comme un moment qui, certes, est froid et sombre, mais qui va passer et sera bientôt teinté de couleurs plus joyeuses.
 
 <figure>
-    <img src="../images/casestudies/unaya/humeurs-diagramme.png" alt="Diagramme en barres des neuf niveaux d'humeur, de Nuit noire à Radieux">
+    <img src="../images/casestudies/unaya/humeurs-diagramme.jpg" alt="Diagramme en barres des neuf niveaux d'humeur, de Nuit noire à Radieux">
 </figure>
 
 Pour restituer ces humeurs sur l'écran du jour, nous avons proposé un diagramme en barres. Il permet d'afficher côte à côte les 9 niveaux d'humeur et de visualiser d'un coup d'œil leur proportion respective sur la journée. À l'état replié, seuls les deux extrêmes sont nommés pour garder l'écran léger ; les autres niveaux restent accessibles aux lecteurs d'écran et dans le libellé du filtre actif.
@@ -144,7 +144,7 @@ Nous ne voulions pas assommer les utilisateurs avec des chiffres, et l’espace 
 * **Indiquer pour chaque domaine l’humeur globale en fonction des entrées saisies par l’utilisateur dans le temps qu’il a sélectionné** : Les devs ont mis en place un calcul, en attribuant un score à chacune des 9 humeurs possibles. Un domaine est donc la moyenne de chaque humeur qui lui est associées sur un temps donné, selon les activités précisées par l’utilisateur
 
 <figure>
-    <img src="../images/casestudies/unaya/mon-unaya.png" alt="Écran Mon Unaya : des bulles de tailles différentes représentent les domaines d'activité">
+    <img src="../images/casestudies/unaya/mon-unaya.jpg" alt="Écran Mon Unaya, où des bulles de tailles différentes représentent les domaines d'activité, et écran d'aide avec la légende des icônes">
 </figure>
 
 Côté intégration, ce graphique a été l'un des écrans les plus délicats à mettre en place. Les bulles devaient se répartir sans se chevaucher, quelle que soit leur taille, sur un petit écran mobile. L'affichage des activités à l'intérieur d'un domaine a posé un défi particulier : les noms d'activités sont parfois longs, et les bulles petites. Les labels ont donc été posés au-dessus des bulles, avec une taille de police qui s'adaptait à celle de la bulle. Les mots les plus longs ont été abrégés et un espace a été réservé autour de chaque bulle pour éviter toute superposition.
@@ -154,7 +154,7 @@ Côté intégration, ce graphique a été l'un des écrans les plus délicats à
 Avec tant de couleurs, il a fallu réfléchir au système pour éviter les problèmes de contrastes et d’accessibilité en jouant sur **un texte qui s’adapte à la couleur de fond et parfois sur les tailles de police.** De plus, l’opacité des fonds avec dégradé a été baissée pour s’adapter au texte, en particulier lorsque celui-ci est petit.
 
 <figure>
-    <img src="../images/casestudies/unaya/accessibilite-contrastes.png" alt="Le même écran sur fond violet et sur fond vert, avec une couleur de texte adaptée à chaque fond">
+    <img src="../images/casestudies/unaya/accessibilite-contrastes.jpg" alt="Le même écran sur fond violet et sur fond vert, avec une couleur de texte adaptée à chaque fond">
 </figure>
 
 > La co-construction entre Elao et nous a été très riche et instructive. L'expertise de chacun a pu s'exprimer et nous nous sommes senties conseillées et soutenues dans notre démarche.

@@ -6,6 +6,7 @@ date: "2026-12-23"
 # Params
 metaDescription: "Unaya - Conception, direction artistique et développement d'une application web de journaling pour valoriser son quotidien"
 description: "Co-concevoir une application qui aide chacun à valoriser son quotidien, de la plateforme de marque et la direction artistique jusqu'au développement."
+websiteUrl: https://www.unaya-yourwaytohealth.fr/
 clients: Unaya
 size: 6 mois
 services: ["Conception UI/UX/DA", "Accompagnement", "Développement"]
@@ -26,7 +27,7 @@ C’est avec cette conviction qu’elles nous ont sollicités pour co-concevoir 
 
 En parallèle des ateliers de conception de l’application, Murielle et Emmanuelle ont accompagné l’équipe Unaya dans la construction d’un positionnement de marque clair. En deux ateliers, nous avons posé les fondations de la marque : ses valeurs, ses cibles, son positionnement et sa mission. Un socle qui facilite aujourd’hui la communication autour de l’application et nourrit une identité authentique, cohérente et fidèle à l’équipe qui la porte.
 
-Cette étape était primordiale pour pouvoir construire par la suite la direction artistique et l’UI de l’application qui en découle (et c’est encore plus sympa quand ces ateliers sont fait dans une ambiance conviviale en fin de journée 😉).
+Cette étape était primordiale pour pouvoir construire par la suite la direction artistique et l’UI de l’application qui en découle (et c’est encore plus sympa quand ces ateliers sont faits dans une ambiance conviviale en fin de journée 😉).
 
 <!-- TODO image : récupérer des captures du doc (plateforme de marque) -->
 
@@ -36,7 +37,7 @@ Cette étape était primordiale pour pouvoir construire par la suite la directio
 
 ### La direction artistique
 
-Après avoir finalisée la plateforme de marque, Emmanuelle a travaillé sur la direction artistique de la marque. Comme pour toute identité visuelle, l’enjeu était de représenter au mieux l’ADN d’Unaya sans dénaturer la vision première de ses créatrices.
+Après avoir finalisé la plateforme de marque, Emmanuelle a travaillé sur la direction artistique de la marque. Comme pour toute identité visuelle, l’enjeu était de représenter au mieux l’ADN d’Unaya sans dénaturer la vision première de ses créatrices.
 
 Nous devions imaginer une marque à la fois rassurante et fun, capable de traduire la légèreté que l'on ressent lorsqu'on dépose enfin sa charge mentale. Elle devait avoir une image presque maternelle, sans pour autant infantiliser les personnes qui l'utilisent.
 
@@ -82,7 +83,7 @@ On les retrouve en fond de visuels ou de sections, mais aussi dans l'application
     <img src="../images/casestudies/unaya/degrades-fonds.jpg" alt="Neuf dégradés de couleurs avec du grain">
     <img src="../images/casestudies/unaya/degrades-visuels.jpg" alt="Visuel Unaya sur fond dégradé bleu : « Le courage n’est pas l’absence de peur mais la capacité à affronter celle-ci. »">
     <figcaption>
-      <span class="figure__legend">Quelques dégradé utilisables en fond de visuels</span>
+      <span class="figure__legend">Quelques dégradés utilisables en fond de visuels</span>
     </figcaption>
 </figure>
 
@@ -108,7 +109,7 @@ L’idée de représenter l’univers de chaque utilisateur comme une galaxie no
     <img src="../images/casestudies/unaya/exploration-saisie.jpg" alt="Maquettes de l'accueil et de la saisie d'une activité">
     <img src="../images/casestudies/unaya/exploration-restitution.jpg" alt="Maquettes de la restitution du temps, de l'humeur et de l'énergie">
     <figcaption>
-      <span class="figure__legend">les premières explorations du parcours de saisie des activités et de la restitution des informations</span>
+      <span class="figure__legend">Les premières explorations du parcours de saisie des activités et de la restitution des informations</span>
     </figcaption>
 </figure>
 
@@ -116,9 +117,9 @@ L’idée de représenter l’univers de chaque utilisateur comme une galaxie no
 
 Comme expliqué, nous avons opté pour des dégradés de couleur afin de pouvoir raconter une histoire avec du sens et rester cohérents avec les attentes des clientes.
 
-Dans les applications de suivi des humeurs, celles-ci sont généralement représentées par des smileys plus ou moins souriants, ou encore par un système de météo allant du soleil à la pluie. Nous trouvions que ces représentations pouvaient avoir un côté connotés, avec les humeurs les moins agréables vues comme mauvaises, surtout lorsque l’application montre visuellement l’impact de nos journées comme le fait Unaya.
+Dans les applications de suivi des humeurs, celles-ci sont généralement représentées par des smileys plus ou moins souriants, ou encore par un système de météo allant du soleil à la pluie. Nous trouvions que ces représentations pouvaient avoir un côté connoté, avec les humeurs les moins agréables vues comme mauvaises, surtout lorsque l’application montre visuellement l’impact de nos journées comme le fait Unaya.
 
-Déjà lors de la création de la plateforme de marques, nous avions convenu que la santé mentale ne devait pas être jugée ni qualifiées selon des critères de bien ou de mal. Ainsi, il nous fallait donc trouver un système pour exprimer des humeurs changeantes sans y apposer trop d’étiquettes. De plus, ces humeurs ne sont pas unidimensionnelles, et ont requis l’addition de deux variables : les ressentis et l’énergie dépensée pour chaque moment rentré. Si le **ressenti** de chaque expérience passe forcément par une caractérisation allant du très bon au très mauvais, les humeurs, elles, suivent la métaphore d’un ciel passant de la nuit à l’aube.
+Déjà lors de la création de la plateforme de marque, nous avions convenu que la santé mentale ne devait pas être jugée ni qualifiée selon des critères de bien ou de mal. Ainsi, il nous fallait donc trouver un système pour exprimer des humeurs changeantes sans y apposer trop d’étiquettes. De plus, ces humeurs ne sont pas unidimensionnelles, et ont requis l’addition de deux variables : les ressentis et l’énergie dépensée pour chaque moment rentré. Si le **ressenti** de chaque expérience passe forcément par une caractérisation allant du très bon au très mauvais, les humeurs, elles, suivent la métaphore d’un ciel passant de la nuit à l’aube.
 
 <figure>
     <img src="../images/casestudies/unaya/humeurs-saisie.jpg" alt="Trois écrans de saisie d'une activité, dont le dégradé change selon la qualité et l'énergie renseignées">
@@ -134,14 +135,14 @@ Pour restituer ces humeurs sur l'écran du jour, nous avons proposé un diagramm
 
 #### Visualiser l’Unaya
 
-L’Unaya, c’est donc ce monde intérieur qui se teinte en fonction de nos expériences journalières. Mais en plus de l’humeur, les clientes voulait aussi être en mesure de donner des informations sur le temps que l’on accorde à chaque domaine de notre vie (la maison et ses tâches ménagères, le travail, la vie sociale, le temps accordé au animaux etc…). Nous avons donc été confronté à de la visualisation d’information, qui se complexifie au fur et à mesure, et qui a demandé une réflexion poussée entre développeurs et designers afin de transmettre au mieux cette information.
+L’Unaya, c’est donc ce monde intérieur qui se teinte en fonction de nos expériences journalières. Mais en plus de l’humeur, les clientes voulaient aussi être en mesure de donner des informations sur le temps que l’on accorde à chaque domaine de notre vie (la maison et ses tâches ménagères, le travail, la vie sociale, le temps accordé aux animaux, etc.). Nous avons donc été confrontés à de la visualisation d’information, qui se complexifie au fur et à mesure, et qui a demandé une réflexion poussée entre développeurs et designers afin de transmettre au mieux cette information.
 
-Nous ne voulions pas assommer les utilisateurs avec des chiffres, et l’espace réduit (les écrans ont été pensés en mobile first) nous imposaient un espace restreint. Il fallait pouvoir :
+Nous ne voulions pas assommer les utilisateurs avec des chiffres, et l’espace réduit (les écrans ont été pensés en mobile first) nous imposait un espace restreint. Il fallait pouvoir :
 
 * **Visualiser les informations sur un temps donné** : nous avons simplement créé un filtre.
-* **Identifier clairement les domaines** : de simples icônes et une légendes ont permis, dans certains cas, de supprimer le texte qui aurait pris beaucoup de place
-* **Donner une indication des temps passés pour chacun d’eux** : Au lieux d’utiliser un nouveau graphique (comme sur la page d’accueil, qui permet de voir la répartition des humeurs sur la journée) nous voulions pouvoir montrer les **temps relatifs** passés et pour cela, nous avons utilisé des “bulles”, dont la taille indique la place prise par les domaines les uns par rapport aux autres dans un temps imparti.
-* **Indiquer pour chaque domaine l’humeur globale en fonction des entrées saisies par l’utilisateur dans le temps qu’il a sélectionné** : Les devs ont mis en place un calcul, en attribuant un score à chacune des 9 humeurs possibles. Un domaine est donc la moyenne de chaque humeur qui lui est associées sur un temps donné, selon les activités précisées par l’utilisateur
+* **Identifier clairement les domaines** : de simples icônes et une légende ont permis, dans certains cas, de supprimer le texte qui aurait pris beaucoup de place
+* **Donner une indication des temps passés pour chacun d’eux** : Au lieu d’utiliser un nouveau graphique (comme sur la page d’accueil, qui permet de voir la répartition des humeurs sur la journée) nous voulions pouvoir montrer les **temps relatifs** passés et pour cela, nous avons utilisé des “bulles”, dont la taille indique la place prise par les domaines les uns par rapport aux autres dans un temps imparti.
+* **Indiquer pour chaque domaine l’humeur globale en fonction des entrées saisies par l’utilisateur dans le temps qu’il a sélectionné** : Les devs ont mis en place un calcul, en attribuant un score à chacune des 9 humeurs possibles. Un domaine est donc la moyenne de chaque humeur qui lui est associée sur un temps donné, selon les activités précisées par l’utilisateur
 
 <figure>
     <img src="../images/casestudies/unaya/mon-unaya.jpg" alt="Écran Mon Unaya, où des bulles de tailles différentes représentent les domaines d'activité, et écran d'aide avec la légende des icônes">
@@ -160,9 +161,9 @@ Avec tant de couleurs, il a fallu réfléchir au système pour éviter les probl
 > La co-construction entre Elao et nous a été très riche et instructive. L'expertise de chacun a pu s'exprimer et nous nous sommes senties conseillées et soutenues dans notre démarche.
 > <cite>Stéphanie, porteuse du projet</cite>
 
-### Des béta tests avant d’aller plus loin
+### Des bêta-tests avant d’aller plus loin
 
-Avant le lancement, l’application à été confiée à 34 bêta-testeurs pendant plusieurs jours. Une étape essentielle pour une application fondée sur le journaling : son intérêt repose sur la régularité d’usage, et seule une utilisation réelle, au fil des jours, permet de vérifier que l’expérience donne envie de revenir.
+Avant le lancement, l’application a été confiée à 34 bêta-testeurs pendant plusieurs jours. Une étape essentielle pour une application fondée sur le journaling : son intérêt repose sur la régularité d’usage, et seule une utilisation réelle, au fil des jours, permet de vérifier que l’expérience donne envie de revenir.
 
 Les retours ont d’abord confirmé la pertinence du concept : 87 % des testeurs estiment avoir retiré quelque chose de positif de l’utilisation d’Unaya. Beaucoup évoquent une véritable prise de conscience, comme cette testeuse qui a pu « voir les activités qui [la] rechargent et celles qui [l’]épuisent ». La navigation a elle aussi été bien accueillie, avec 88 % de notes satisfaisantes.
 
@@ -178,7 +179,7 @@ Unaya a été, pour l'équipe technique, un projet riche en nouveautés et en d�
 
 #### Un premier projet avec nos nouveaux process IA
 
-Unaya a été le premier projet mené avec les process de développement assisté par IA que nous avons mis en place chez Elao. Concrètement, nous sommes passés de l’usage de l’IA en autocomplétion, ou en vibe coding, à un usage IA cadré, avec son ensemble de harnais pour rendre la génération plus déterministe. Cela nous a permis de gagner du **temps de production**, pour l’investir dans davantage de conception et de revues, tout en gardant un haut **niveau d’exigence** grâce aux revues humaines et de nombreux garde-fous (règles d’accessibilité, tests,…). Ce projet nous a servi de **terrain d’apprentissage** et a nourri l’amélioration de ces méthodes pour les suivants.
+Unaya a été le premier projet mené avec les process de développement assisté par IA que nous avons mis en place chez Elao. Concrètement, nous sommes passés de l’usage de l’IA en autocomplétion, ou en vibe coding, à un usage IA cadré, avec son ensemble de harnais pour rendre la génération plus déterministe. Cela nous a permis de gagner du **temps de production**, pour l’investir dans davantage de conception et de revues, tout en gardant un haut **niveau d’exigence** grâce aux revues humaines et de nombreux garde-fous (règles d’accessibilité, tests…). Ce projet nous a servi de **terrain d’apprentissage** et a nourri l’amélioration de ces méthodes pour les suivants.
 
 #### Des paiements récurrents avec Stripe
 
@@ -197,5 +198,5 @@ En journaling, les utilisateurs notent ce qu’ils vivent et ce que cela leur co
 * Un développement en cours de l’offre en BtoB
 * Un développement de la communication qui paie (Unaya est paru dans le magazine Top Maman de décembre/février).
 
-> La collaboration avec Elao, nous a permis de structurer et d’affiner le projet d’Unaya. Grâce à l'expertise de chacun, nous avons pu construire des bases solides pour l'avenir du projet.
+> La collaboration avec Elao nous a permis de structurer et d’affiner le projet d’Unaya. Grâce à l'expertise de chacun, nous avons pu construire des bases solides pour l'avenir du projet.
 > <cite>Stéphanie, porteuse du projet</cite>

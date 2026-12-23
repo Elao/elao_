@@ -2,7 +2,6 @@
 title: "Unaya"
 lastModified: "2026-12-23"
 date: "2026-12-23"
-enabled: false # TODO : retirer cette ligne une fois les visuels intégrés
 
 # Params
 metaDescription: "Unaya - Conception, direction artistique et développement d'une application web de journaling pour valoriser son quotidien"
@@ -157,8 +156,6 @@ Avec tant de couleurs, il a fallu réfléchir au système pour éviter les probl
 <figure>
     <img src="../images/casestudies/unaya/accessibilite-contrastes.png" alt="Le même écran sur fond violet et sur fond vert, avec une couleur de texte adaptée à chaque fond">
 </figure>
-
-<!-- TODO image : Screenshot 2026-12-21 at 17.45.53.png -->
 
 > La co-construction entre Elao et nous a été très riche et instructive. L'expertise de chacun a pu s'exprimer et nous nous sommes senties conseillées et soutenues dans notre démarche.
 > <cite>Stéphanie, porteuse du projet</cite>

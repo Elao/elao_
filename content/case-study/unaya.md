@@ -12,7 +12,7 @@ size: 6 mois
 services: ["Conception UI/UX/DA", "Accompagnement", "Développement"]
 terms: ["react", "supabase"]
 members: ["mzelboch", "eflahaut", "pmoreau", "msteinhausser", "xgorse", "equentin"]
-images: ["content/images/casestudies/unaya/principal.jpg"]
+images: ["content/images/casestudies/unaya/visuel-principal.jpg"]
 ---
 
 ## Le contexte du projet
@@ -30,7 +30,7 @@ En parallèle des ateliers de conception de l’application, Murielle et Emmanue
 Cette étape était primordiale pour pouvoir construire par la suite la direction artistique et l’UI de l’application qui en découle (et c’est encore plus sympa quand ces ateliers sont faits dans une ambiance conviviale en fin de journée 😉).
 
 <figure class="figure--medium">
-    <img src="../images/casestudies/unaya/plateforme-marque-valoriser.jpg" alt="Diapositive « Valoriser » : ce que cette valeur signifie pour Unaya et comment elle s'incarne dans l'application">
+    <img src="../images/casestudies/unaya/plateforme-marque-valoriser-hd.jpg" alt="Diapositive « Valoriser » : ce que cette valeur signifie pour Unaya et comment elle s'incarne dans l'application">
     <figcaption>
       <span class="figure__legend">Extrait de la présentation plateforme de marque</span>
     </figcaption>
@@ -207,7 +207,7 @@ Mais ces tests ont surtout mis en lumière ce qui freinait l’usage au quotidie
 Ces enseignements ont directement nourri la suite du projet : une sélection du temps plus précise, une recherche enrichie par mots-clés, la possibilité d’associer plusieurs domaines à une même activité, ou encore une refonte de la palette pour rendre la lecture de l’Unaya plus intuitive.
 
 <figure class="figure--medium">
-    <img src="../images/casestudies/unaya/beta-tests-benefice.jpg" alt="Diapositive « Un réel bénéfice perçu » : 87 % des utilisateurs estiment avoir retiré quelque chose de positif de l'utilisation d'Unaya, avec trois témoignages">
+    <img src="../images/casestudies/unaya/beta-tests-benefice-hd.jpg" alt="Diapositive « Un réel bénéfice perçu » : 87 % des utilisateurs estiment avoir retiré quelque chose de positif de l'utilisation d'Unaya, avec trois témoignages">
     <figcaption>
       <span class="figure__legend">Extrait de la restitution des tests utilisateurs</span>
     </figcaption>

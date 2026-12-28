@@ -38,6 +38,9 @@ Cette étape était primordiale pour pouvoir construire par la suite la directio
 
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/atelier-equipe.jpg" alt="L'équipe Unaya avec Murielle et Emmanuelle lors d'un atelier sur la plateforme de marque">
+    <figcaption>
+      <span class="figure__legend">Photo de l'équipe Unaya avec Emmanuelle et Murielle lors d'un atelier plateforme de marque.</span>
+    </figcaption>
 </figure>
 
 ### La direction artistique
@@ -60,7 +63,13 @@ Les clientes étaient arrivées avec l'image d'un phénix, symbole de cette rena
 
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/logo-declinaisons.png" alt="Déclinaisons du logo Unaya sur les différentes couleurs de la marque">
+</figure>
+
+<figure class="figure--small">
     <img src="../images/casestudies/unaya/cartes-de-visite.jpg" alt="Maquette des cartes de visite Unaya">
+    <figcaption>
+      <span class="figure__legend">Visuel d'une carte de visite permettant de voir l'utilisation du logo Unaya.</span>
+    </figcaption>
 </figure>
 
 #### Les couleurs
@@ -80,12 +89,18 @@ On les retrouve en fond de visuels ou de sections, mais aussi dans l'application
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/degrades-application.png" alt="Les neuf dégradés de l'application, du bleu et jaune au bleu nuit">
     <figcaption>
-      <span class="figure__legend">Les dégradés dans l’application</span>
+      <span class="figure__legend">Visuel des différents dégradés réalisés pour l'application.</span>
     </figcaption>
 </figure>
 
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/degrades-fonds.jpg" alt="Neuf dégradés de couleurs avec du grain">
+    <figcaption>
+      <span class="figure__legend">Visuel des différents fonds réalisés à partir des dégradés.</span>
+    </figcaption>
+</figure>
+
+<figure class="figure--small">
     <img src="../images/casestudies/unaya/degrades-visuels.jpg" alt="Visuel Unaya sur fond dégradé bleu : « Le courage n’est pas l’absence de peur mais la capacité à affronter celle-ci. »">
     <figcaption>
       <span class="figure__legend">Quelques dégradés utilisables en fond de visuels</span>
@@ -128,6 +143,9 @@ Déjà lors de la création de la plateforme de marque, nous avions convenu que 
 
 <figure>
     <img src="../images/casestudies/unaya/humeurs-saisie.jpg" alt="Trois écrans de saisie d'une activité, dont le dégradé change selon la qualité et l'énergie renseignées">
+    <figcaption>
+      <span class="figure__legend">Visuel des écrans représentant les différentes humeurs à travers des dégradés.</span>
+    </figcaption>
 </figure>
 
 Pour chacune des 9 combinaisons ressenti/énergie, nous avons ainsi créé un dégradé allant du bleu nuit au vert éclatant, et chaque nom d’humeur a été choisi en conséquence. De nuit noire à Aube éclatante, les utilisateurs ne voient donc jamais leur état d’esprit comme une scène grise et figée, mais comme un moment qui, certes, est froid et sombre, mais qui va passer et sera bientôt teinté de couleurs plus joyeuses.
@@ -161,6 +179,9 @@ Avec tant de couleurs, il a fallu réfléchir au système pour éviter les probl
 
 <figure>
     <img src="../images/casestudies/unaya/accessibilite-contrastes.jpg" alt="Le même écran sur fond violet et sur fond vert, avec une couleur de texte adaptée à chaque fond">
+    <figcaption>
+      <span class="figure__legend">Visuel montrant le passage d'un texte clair à un texte foncé en fonction de la couleur de fond.</span>
+    </figcaption>
 </figure>
 
 > La co-construction entre Elao et nous a été très riche et instructive. L'expertise de chacun a pu s'exprimer et nous nous sommes senties conseillées et soutenues dans notre démarche.

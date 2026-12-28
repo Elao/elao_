@@ -39,7 +39,7 @@ Cette étape était primordiale pour pouvoir construire par la suite la directio
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/atelier-equipe.jpg" alt="L'équipe Unaya avec Murielle et Emmanuelle lors d'un atelier sur la plateforme de marque">
     <figcaption>
-      <span class="figure__legend">Photo de l'équipe Unaya avec Emmanuelle et Murielle lors d'un atelier plateforme de marque.</span>
+      <span class="figure__legend">Photo de l'équipe Unaya avec Emmanuelle et Murielle lors d'un atelier plateforme de marque</span>
     </figcaption>
 </figure>
 
@@ -64,14 +64,14 @@ Les clientes étaient arrivées avec l'image d'un phénix, symbole de cette rena
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/logo-declinaisons.png" alt="Déclinaisons du logo Unaya sur les différentes couleurs de la marque">
     <figcaption>
-      <span class="figure__legend">Visuels représentant le logo Unaya sous différentes formes.</span>
+      <span class="figure__legend">Visuels représentant le logo Unaya sous différentes formes</span>
     </figcaption>
 </figure>
 
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/cartes-de-visite.jpg" alt="Maquette des cartes de visite Unaya">
     <figcaption>
-      <span class="figure__legend">Visuel d'une carte de visite permettant de voir l'utilisation du logo Unaya.</span>
+      <span class="figure__legend">Visuel d'une carte de visite permettant de voir l'utilisation du logo Unaya</span>
     </figcaption>
 </figure>
 
@@ -92,14 +92,14 @@ On les retrouve en fond de visuels ou de sections, mais aussi dans l'application
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/degrades-application.png" alt="Les neuf dégradés de l'application, du bleu et jaune au bleu nuit">
     <figcaption>
-      <span class="figure__legend">Visuel des différents dégradés réalisés pour l'application.</span>
+      <span class="figure__legend">Visuel des différents dégradés réalisés pour l'application</span>
     </figcaption>
 </figure>
 
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/degrades-fonds.jpg" alt="Neuf dégradés de couleurs avec du grain">
     <figcaption>
-      <span class="figure__legend">Visuel des différents fonds réalisés à partir des dégradés.</span>
+      <span class="figure__legend">Visuel des différents fonds réalisés à partir des dégradés</span>
     </figcaption>
 </figure>
 
@@ -147,7 +147,7 @@ Déjà lors de la création de la plateforme de marque, nous avions convenu que 
 <figure>
     <img src="../images/casestudies/unaya/humeurs-saisie.jpg" alt="Trois écrans de saisie d'une activité, dont le dégradé change selon la qualité et l'énergie renseignées">
     <figcaption>
-      <span class="figure__legend">Visuel des écrans représentant les différentes humeurs à travers des dégradés.</span>
+      <span class="figure__legend">Visuel des écrans représentant les différentes humeurs à travers des dégradés</span>
     </figcaption>
 </figure>
 
@@ -156,7 +156,7 @@ Pour chacune des 9 combinaisons ressenti/énergie, nous avons ainsi créé un d�
 <figure>
     <img src="../images/casestudies/unaya/humeurs-diagramme.jpg" alt="Diagramme en barres des neuf niveaux d'humeur, de Nuit noire à Radieux">
     <figcaption>
-      <span class="figure__legend">Écran du diagramme en barres.</span>
+      <span class="figure__legend">Écran du diagramme en barres</span>
     </figcaption>
 </figure>
 
@@ -176,7 +176,7 @@ Nous ne voulions pas assommer les utilisateurs avec des chiffres, et l’espace 
 <figure>
     <img src="../images/casestudies/unaya/mon-unaya.jpg" alt="Écran Mon Unaya, où des bulles de tailles différentes représentent les domaines d'activité, et écran d'aide avec la légende des icônes">
     <figcaption>
-      <span class="figure__legend">Écrans « Mon Unaya ».</span>
+      <span class="figure__legend">Écrans « Mon Unaya »</span>
     </figcaption>
 </figure>
 
@@ -189,7 +189,7 @@ Avec tant de couleurs, il a fallu réfléchir au système pour éviter les probl
 <figure>
     <img src="../images/casestudies/unaya/accessibilite-contrastes.jpg" alt="Le même écran sur fond violet et sur fond vert, avec une couleur de texte adaptée à chaque fond">
     <figcaption>
-      <span class="figure__legend">Visuel montrant le passage d'un texte clair à un texte foncé en fonction de la couleur de fond.</span>
+      <span class="figure__legend">Visuel montrant le passage d'un texte clair à un texte foncé en fonction de la couleur de fond</span>
     </figcaption>
 </figure>
 

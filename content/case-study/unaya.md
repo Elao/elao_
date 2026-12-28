@@ -63,6 +63,9 @@ Les clientes étaient arrivées avec l'image d'un phénix, symbole de cette rena
 
 <figure class="figure--small">
     <img src="../images/casestudies/unaya/logo-declinaisons.png" alt="Déclinaisons du logo Unaya sur les différentes couleurs de la marque">
+    <figcaption>
+      <span class="figure__legend">Visuels représentant le logo Unaya sous différentes formes.</span>
+    </figcaption>
 </figure>
 
 <figure class="figure--small">
@@ -152,6 +155,9 @@ Pour chacune des 9 combinaisons ressenti/énergie, nous avons ainsi créé un d�
 
 <figure>
     <img src="../images/casestudies/unaya/humeurs-diagramme.jpg" alt="Diagramme en barres des neuf niveaux d'humeur, de Nuit noire à Radieux">
+    <figcaption>
+      <span class="figure__legend">Écran du diagramme en barres.</span>
+    </figcaption>
 </figure>
 
 Pour restituer ces humeurs sur l'écran du jour, nous avons proposé un diagramme en barres. Il permet d'afficher côte à côte les 9 niveaux d'humeur et de visualiser d'un coup d'œil leur proportion respective sur la journée. À l'état replié, seuls les deux extrêmes sont nommés pour garder l'écran léger ; les autres niveaux restent accessibles aux lecteurs d'écran et dans le libellé du filtre actif.
@@ -169,6 +175,9 @@ Nous ne voulions pas assommer les utilisateurs avec des chiffres, et l’espace 
 
 <figure>
     <img src="../images/casestudies/unaya/mon-unaya.jpg" alt="Écran Mon Unaya, où des bulles de tailles différentes représentent les domaines d'activité, et écran d'aide avec la légende des icônes">
+    <figcaption>
+      <span class="figure__legend">Écrans « Mon Unaya ».</span>
+    </figcaption>
 </figure>
 
 Côté intégration, ce graphique a été l'un des écrans les plus délicats à mettre en place. Les bulles devaient se répartir sans se chevaucher, quelle que soit leur taille, sur un petit écran mobile. L'affichage des activités à l'intérieur d'un domaine a posé un défi particulier : les noms d'activités sont parfois longs, et les bulles petites. Les labels ont donc été posés au-dessus des bulles, avec une taille de police qui s'adaptait à celle de la bulle. Les mots les plus longs ont été abrégés et un espace a été réservé autour de chaque bulle pour éviter toute superposition.

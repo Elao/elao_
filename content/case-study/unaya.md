@@ -1,7 +1,7 @@
 ---
 title: "Unaya®"
-lastModified: "2026-12-23"
-date: "2026-12-23"
+lastModified: "2027-01-05"
+date: "2027-01-05"
 
 # Params
 metaDescription: "Unaya® - Conception, direction artistique et développement d'une application web de journaling pour valoriser son quotidien"

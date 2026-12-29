@@ -8,6 +8,14 @@ figure {
   }
 }
 
+.figure--small img {
+  max-width: min(100%, 640px);
+}
+
+.figure--medium img {
+  max-width: min(100%, 800px);
+}
+
 figcaption {
   margin: 0 auto;
   max-width: 600px;

@@ -13,19 +13,19 @@ authors:            ["gfaivre"]
 
 ---
 
-Dans cet article je vais tenté d'expliquer comment fonctionne actuellement le SPF pour nos emails, mais également de détailler au maximum les différentes options que fournit le framework afin de créer nos propres enregistrements. L'ensemble de ces options peuvent être retrouvées sur le site officiel (anglais): <a href="http://www.openspf.org/SPF_Record_Syntax" title="OpenSPF">OpenSPF.org</a>
+Dans cet article je vais tenté d'expliquer comment fonctionne actuellement le SPF pour nos emails, mais également de détailler au maximum les différentes options que fournit le framework afin de créer nos propres enregistrements. L'ensemble de ces options peuvent être retrouvées sur le site officiel (anglais): <a href="https://intodns.ai/learn/spf-record-syntax" title="OpenSPF">OpenSPF.org</a>
 
-Le SPF est une spécification publiée le 28 Avril 2006, pour la RFC c'est <a href="http://www.openspf.org/RFC_4408" title="RFC_4408">ici</a>
+Le SPF est une spécification publiée le 28 Avril 2006, pour la RFC c'est <a href="https://www.rfc-editor.org/rfc/rfc4408" title="RFC_4408">ici</a>
 
 Ce qui suit est une traduction du manuel officiel que l'on peut trouver sur le site ci-dessus: Les noms de domaines définissent 0 ou plusieurs mécanismes. Ces mécanismes peuvent être utilisés pour décrire le paramétrage des hôtes désignés comme serveurs de mail sortant, c'est à dire autorisés à envoyer des emails pour le domaine concerné.
 
 
-<a href="http://www.openspf.org/SPF_Record_Syntax#all">all</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#ip4">ip4</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#ip6">ip6</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#a">a</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#mx">mx</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#ptr">ptr</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#exists">exists</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#include">include</a>
+<a href="https://intodns.ai/learn/spf-record-syntax#all">all</a> | <a href="https://intodns.ai/learn/spf-record-syntax#ip4">ip4</a> | <a href="https://intodns.ai/learn/spf-record-syntax#ip6">ip6</a> | <a href="https://intodns.ai/learn/spf-record-syntax#a">a</a> | <a href="https://intodns.ai/learn/spf-record-syntax#mx">mx</a> | <a href="https://intodns.ai/learn/spf-record-syntax#ptr">ptr</a> | <a href="https://intodns.ai/learn/spf-record-syntax#exists">exists</a> | <a href="https://intodns.ai/learn/spf-record-syntax#include">include</a>
 
 
 Chaque domaine peut également définir des "modificateurs". Chacun d'entre eux ne peut apparaitre **qu'une seule fois** !
 
-<a href="http://www.openspf.org/SPF_Record_Syntax#redirect">redirect</a> | <a href="http://www.openspf.org/SPF_Record_Syntax#exp">exp</a>
+<a href="https://intodns.ai/learn/spf-record-syntax#redirect">redirect</a> | <a href="https://intodns.ai/learn/spf-record-syntax#exp">exp</a>
 
 ### Les mécanismes
 
